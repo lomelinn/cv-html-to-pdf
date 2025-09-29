@@ -1,6 +1,6 @@
-# � Professional CV - Erick Lomelín
+#  Professional CV - Erick Lomelín
 
-A modern, responsive CV built with **Tailwind CSS** featuring automated PDF generation capabilities. This project showcases a professional two-column layout with bilingual support (Spanish/English) and seamless PDF export functionality.
+A modern CV built with **Tailwind CSS** featuring automated PDF generation capabilities. This project showcases a professional two-column layout with bilingual support (Spanish/English) and seamless PDF export functionality.
 
 ![CV Preview](https://img.shields.io/badge/CV-Professional-blue)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
